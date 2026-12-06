@@ -35,6 +35,16 @@ reports measured results, including where the numbers did not improve.
   conditions, safety gates at purchases, sending and credentials, and
   a verifier that is independent of the agent.
 
+## Documentation set
+
+- [research-verification-workbench](https://github.com/daikijaaf/research-verification-workbench):
+  the same three prototypes taken through a full documentation flow
+  for a fictional product: a Business Requirements Document, a
+  Product Requirements Document, a Software Design Document, and a
+  Technical Specification Document, with requirements traced from
+  business objectives to technical specifications. Business to
+  engineering, in one set.
+
 ## Background
 
 - ByteDance: TikTok Ads agency partnerships, TikTok Shop Ads, TikTok
