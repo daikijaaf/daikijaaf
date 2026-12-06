@@ -1,24 +1,4 @@
-# Daiki Jaafoura
 
-Executive Officer at Glance (InMobi Group), Commerce and Alliances, Japan.
-
-I build commerce and partnership businesses in Japan, from 0 to 1 and
-1 to 100, scaling from Japan across the globe. I also prototype the AI
-systems behind that work myself, in Python, and measure them before I
-trust them.
-
-## Range
-
-- Go to market: commerce, content and partnership businesses. Agency
-  and advertiser ecosystems, revenue operations, Japan P&L.
-- AI engineering: retrieval systems, multi-agent deliberation, and
-  browser agents, built small, evaluated with labeled data, and run
-  with explicit stop rules.
-
-## Projects: environments for careful AI work
-
-Three runnable projects. Each runs locally with no API key, and each
-reports measured results, including where the numbers did not improve.
 
 - [multi-agent-langgraph-lab](https://github.com/daikijaaf/multi-agent-langgraph-lab):
   deliberation. A LangGraph pipeline with a planner, three fixed-role
