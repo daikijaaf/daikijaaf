@@ -1,11 +1,6 @@
 # Daiki Jaafoura
 
-Executive Officer at Glance (InMobi Group), Commerce and Alliances, Japan.
 
-I build commerce and partnership businesses in Japan, from 0 to 1 and
-1 to 100, scaling from Japan across the globe. I also prototype the AI
-systems behind that work myself, in Python, and measure them before I
-trust them.
 
 ## Range
 
