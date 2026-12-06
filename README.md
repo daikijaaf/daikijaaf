@@ -1,6 +1,11 @@
 # Daiki Jaafoura
 
+Executive Officer at Glance (InMobi Group), Commerce and Alliances, Japan.
 
+I build commerce and partnership businesses in Japan, from 0 to 1 and
+1 to 100, scaling from Japan across the globe. I also prototype the AI
+systems behind that work myself, in Python, and measure them before I
+trust them.
 
 ## Range
 
@@ -19,8 +24,13 @@ reports measured results, including where the numbers did not improve.
   deliberation. A LangGraph pipeline with a planner, three fixed-role
   workers (research, analysis, and a designated critic that attacks
   premises), and a judge. Failure injection and recovery are built in.
-  Against a single-agent baseline it scored higher on premise checking
-  and cost five times the calls. Both facts are in the README.
+  It includes a structural comparison against a single-agent template:
+  the pipeline template scores higher on premise checking (10.0/10
+  against 8.83/10), a difference that follows from how the two
+  templates are constructed (the single-agent critique is a fixed
+  line) rather than a measured effect of role separation, and it
+  costs five times the calls. The comparison and its limits are
+  documented in the README.
 - [rag-eval-lab](https://github.com/daikijaaf/rag-eval-lab):
   grounded knowledge. A retrieval lab comparing BM25, TF-IDF, hybrid
   search, query rewrite and reranking on a labeled question set, with
